@@ -79,3 +79,7 @@ it was about.
 - Not now: a forwarding address that reads e-mails by itself, OCR for
   scanned PDFs, readers for Reichelt, Mouser and AliExpress (the agent
   covers them meanwhile).
+
+**Amended by [ADR-0025](0025-claude-ai-reaches-the-stock-as-the-person.md):**
+the duplicate check also runs in the cloud (`check_order`), for claude.ai.
+Documents and pictures still come in through the edge.
