@@ -53,6 +53,11 @@ supplier document comes in through one door (an e-mail, a PDF, the chat's
 📎): lines are expected, linked to a part the stock has, or skipped, and the
 attached documents are kept on the parts. The chat may propose the import.
 
+**Amended by [ADR-0025](0025-claude-ai-reaches-the-stock-as-the-person.md):**
+claude.ai reads order mails in Gmail and, after the person's yes, adds their
+lines as expected through the cloud's MCP server, as the person. The lines
+wait for the check-in like any other.
+
 ## Diagrams
 
 - [From the order to the shelf](../diagrams/orders.html): a supplier's
