@@ -58,6 +58,10 @@ claude.ai reads order mails in Gmail and, after the person's yes, adds their
 lines as expected through the cloud's MCP server, as the person. The lines
 wait for the check-in like any other.
 
+**Amended by [ADR-0027](0027-one-place-for-each-thing.md):** an admin also
+checks an expected line in on the site, without a scan: where it goes, how
+many came, and the serials of devices.
+
 ## Diagrams
 
 - [From the order to the shelf](../diagrams/orders.html): a supplier's

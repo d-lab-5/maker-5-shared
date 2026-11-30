@@ -69,3 +69,5 @@ robots and rovers) and `robots/arms`. A robot has a controller inside, but it
 is the robot that is lent, charged and labelled, so it is not filed under
 `controllers`. Robots are tracked unit by unit: the edge's guesses and an
 order e-mail's draft make them devices.
+
+**Amended by [ADR-0029](0029-connectors.md):** besides its category, an article lists its connectors (`m5:Connectors`), picked on a page of drawings.

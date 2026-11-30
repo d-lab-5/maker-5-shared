@@ -89,3 +89,5 @@ quantity, and check-in counts it as arrived.
 - A later export to DigitalHome.Cloud reads the `dhc` articles and their
   units.
 - The phone no longer needs an article to put a new part in a box.
+
+**Amended by [ADR-0028](0028-what-is-this.md):** an item may have no label and no place. "What is this?" photos are identified by an agent, and the admin says where the item goes at check-in, then prints its label.

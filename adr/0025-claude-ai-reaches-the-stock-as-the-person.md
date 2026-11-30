@@ -72,3 +72,16 @@ OntoVibeShift (ERP-LAB-5) solved the same problem in its ADR-0025 and ADR-0030: 
 - **Revoking access:** refresh tokens last 30 days. Disabling a person, or revoking the client's tokens, ends the chat's access.
 - **If claude.ai stops registering itself,** the manual fallback is the client id from `custom.mcp_client_id`, with an empty secret.
 - **The edge's chat** ([ADR-0024](0024-supplier-documents-onto-the-parts.md)) stays the way to attach documents and pictures. claude.ai can't hand over a PDF's bytes, so the connector has no document tools.
+
+**Amended by [ADR-0026](0026-an-articles-datasheet-in-turtle.md):** a fourth thing that waits for a person, `propose_datasheet`; `proposeDatasheet` is one of the chat's operations.
+
+**Amended after the security audit of 2026-11-30:**
+- the second line **fails closed**: when a token's client can't be told, materials allows only the chat's operations, and the other functions refuse with "try again";
+- `edgeRelease` refuses the chat too. The generated model reads (organisations, spaces) stay open to it: they are what the person reads on the site;
+- the functions' Cognito rights reach this environment's user pool only;
+- the server runs at most 10 at once;
+- ending one person's access: `docs/claude-ai.md` in maker-5-cloud.
+
+**Amended by [ADR-0028](0028-what-is-this.md):** the tools `whats_this`, `look_at_item` (the photos, as images) and `identify_item` (a suggestion an admin checks in). `intake`, `intakeGet` and `intakeDescribe` are among the chat's operations.
+
+**Amended by [ADR-0029](0029-connectors.md):** the tools `connectors` and `set_connectors`. `articleConnectors` is among the chat's operations. It is the first of them that stays admin-only: an admin with two-step sign-in sets an article's connectors from a chat as from the site. It writes on the article directly, as `link_shop_number` does.
