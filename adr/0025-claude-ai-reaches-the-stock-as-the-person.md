@@ -83,3 +83,5 @@ OntoVibeShift (ERP-LAB-5) solved the same problem in its ADR-0025 and ADR-0030: 
 - ending one person's access: `docs/claude-ai.md` in maker-5-cloud.
 
 **Amended by [ADR-0028](0028-what-is-this.md):** the tools `whats_this`, `look_at_item` (the photos, as images) and `identify_item` (a suggestion an admin checks in). `intake`, `intakeGet` and `intakeDescribe` are among the chat's operations.
+
+**Amended by [ADR-0029](0029-connectors.md):** the tools `connectors` and `set_connectors`. `articleConnectors` is among the chat's operations. It is the first of them that stays admin-only: an admin with two-step sign-in sets an article's connectors from a chat as from the site. It writes on the article directly, as `link_shop_number` does.

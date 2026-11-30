@@ -32,3 +32,8 @@ An agent can often tell from a photo: the rating plate, the markings on a chip, 
 - **The model sees the photos.** The MCP server fetches them by the link the materials function signs for the person: https and the organisation's storage only, at most 2 MB each. The server still holds no rights of its own.
 - **A wrong identification costs nothing until checked in.** The admin sees the photos beside the suggestion.
 - A photo may show what's around the thing. Agents don't keep the photos: the edge caches them locally, and claude.ai sees them only in the chat.
+
+**Amended (2026-11-30):**
+- On a PC the camera opens in the page, at its highest resolution (up to 4K), and can switch between cameras. A browser on a computer ignores the phone's `capture` and would open a file dialog.
+- "What is this?" photos are kept at 2560 px, sharper than the shelf's 1600, because a rating plate is read off them.
+- `look_at_item` sends photos until 4.5 MB of them; it names the rest, to be asked for one at a time.

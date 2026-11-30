@@ -36,3 +36,10 @@ A cable lists both ends, and a power strip its six sockets. An admin saves them 
 - "Which cables have USB-C on one end?" and "which power supply fits this 5.5 × 2.5 jack?" are one filter away.
 - **A new connector** is a row in the ontology and a face in `connectorFaces.ts`. A test fails while either is missing.
 - **The drawings are schematic.** Sizes are to scale, but details such as the exact contacts are simplified. A photo of the article itself stays the article's picture.
+
+**Amended (2026-11-30):**
+- **claude.ai picks connectors too:**
+  - `connectors` looks them up in any language;
+  - `set_connectors` adds to an article's list, or replaces it, after the person said yes.
+- `articleConnectors` is among the chat's operations (ADR-0025), and stays an admin's with two-step sign-in. A member's chat is refused, as on the site.
+- The page has a way back: to the stock, or to the article while picking.
