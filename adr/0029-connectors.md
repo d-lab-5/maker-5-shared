@@ -43,3 +43,9 @@ A cable lists both ends, and a power strip its six sockets. An admin saves them 
   - `set_connectors` adds to an article's list, or replaces it, after the person said yes.
 - `articleConnectors` is among the chat's operations (ADR-0025), and stays an admin's with two-step sign-in. A member's chat is refused, as on the site.
 - The page has a way back: to the stock, or to the article while picking.
+- **The edge's chat has them too:**
+  - `connectors` reads the edge's own copy of the ontology;
+  - `stock` takes a `connector`;
+  - `set_connectors` waits for Confirm on the edge's page.
+
+  The cloud takes it (`materials/article/connectors`) only while the person who linked the edge is an admin with two-step sign-in, as with an intake check-in.
