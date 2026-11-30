@@ -81,3 +81,5 @@ OntoVibeShift (ERP-LAB-5) solved the same problem in its ADR-0025 and ADR-0030: 
 - the functions' Cognito rights reach this environment's user pool only;
 - the server runs at most 10 at once;
 - ending one person's access: `docs/claude-ai.md` in maker-5-cloud.
+
+**Amended by [ADR-0028](0028-what-is-this.md):** the tools `whats_this`, `look_at_item` (the photos, as images) and `identify_item` (a suggestion an admin checks in). `intake`, `intakeGet` and `intakeDescribe` are among the chat's operations.
