@@ -44,7 +44,8 @@ The files in `materials-shared` re-export the package, after the profile.
 How it works:
 - The link is kept on both units (`links`, `linkedBy`), logged on both, and undone the same way (`linkUnit`, `unlinkUnit`).
 - When both articles list their connectors (ADR-0029), the answer says whether they plug together.
-- The scanner has a **Link to** mode: scan the one that serves, pick how, scan the other.
+- The scanner has a **Link to** mode: scan the one that serves, pick how, then scan the other or pick it from a list. The unit card has Link to as well.
+- **A target is scanned or picked, never typed.** Move, Put in and Link to open the camera at once and list the boxes and devices under a search box.
 - The unit's card shows "powers …" and "powered by …".
 - claude.ai sets links with `link_units`, after a yes.
 - Inside another thing stays Put in (`installedIn`, ADR-0027).
