@@ -70,3 +70,7 @@ are and who has them, but not *where* they are.
 - A later **product release** (a "big box" of hardware and software release,
   BOM and documents) refers to boxes, links and files by their ids. Boxes
   carry no release field of their own.
+
+**Amended by [ADR-0027](0027-one-place-for-each-thing.md):** a thing has one
+place; places nest in order (cabinet or bench, then shelf or drawer, then
+box, bag or folder); things are put in by scanning them, then their place.
