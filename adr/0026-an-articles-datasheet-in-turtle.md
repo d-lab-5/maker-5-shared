@@ -48,3 +48,10 @@ What a part *is* (its ratings, connectors and pins) belongs with the article, in
 - **The datasheet link stays,** for the PDF. A datasheet's `schema:url` may point at the same PDF.
 - **A new unit needs a release:** a unit outside the list is refused. Add its UN/CEFACT code to the shape and to the site's labels together.
 - **The edge** reads the datasheet through the `article` read it already uses. Only the ontology copy changes there.
+
+**Amended (2026-12-01):**
+- **The datasheet as text:** beside the Turtle, an admin may write it in Markdown (`sheetMd`, up to 20,000 characters), with a preview, for what a table does not hold: notes, wiring, a pin table copied from the maker. The site reads it with its own small renderer that builds elements, never HTML from the text, and links only http(s). Agents read it in `article`; the Turtle stays the source for values.
+- **The datasheet as a PDF:** uploaded on the site into the organisation's document store (ADR-0024), kind `datasheet`, kept once by its content. It is listed in the datasheet section, not under Documents.
+- **The brand:** an article has a `distributor` besides its `manufacturer`, for a distributor's own brand. The brand shown in the list is the manufacturer, else the distributor, else nothing. Both fields offer the names already used, and take a new one as typed.
+- **Duplicating an article** (a variant: another size of the same part) copies its datasheet, made the new article's own, its text, its PDFs and pictures. It leaves out the units, stock, labels, history, part number and shop numbers, which tell variants apart.
+- **Datasheets are filled from a template per category** (ADR-0031): values carry `schema:propertyID`, their characteristic.
