@@ -49,3 +49,21 @@ A cable lists both ends, and a power strip its six sockets. An admin saves them 
   - `set_connectors` waits for Confirm on the edge's page.
 
   The cloud takes it (`materials/article/connectors`) only while the person who linked the edge is an admin with two-step sign-in, as with an intake check-in.
+
+**Amended (2026-12-01):**
+- **A ninth group, cards:** the slots of a card reader. SD/MMC and microSD (T-Flash) move there from "on a board", and Memory Stick, Memory Stick Duo, xD-Picture Card, CompactFlash, the smart card (ISO 7816) and the mini, micro and nano SIM join them. 112 concepts in all, groups included.
+- **European mains, by system:**
+  - Schuko is named as what it is: type F, CEE 7/3 socket and 7/4 plug;
+  - new: the French type E (CEE 7/5 and 7/6), the hybrid E/F plug (CEE 7/7) and the unearthed contour plug (CEE 7/17).
+
+  Old equipment often has a plug of one system only, so the difference matters.
+- **`m5:fitsInto`:** a plug of one connector goes into a socket of another. The hybrid, contour and Euro plugs fit German and French sockets; an old Schuko-only or French-only plug fits only its own.
+  - The generated list carries it as `fits`.
+  - Link to's fit check uses it (`plugsInto`, dlab5-inventory v0.3.0, ADR-0030).
+  - claude.ai's and the edge's `connectors` return it.
+- **A tap opens a connector's details:**
+  - its face, large, with the pins numbered where the drawing shows them;
+  - the pin table, its standard and rating;
+  - what its plug also fits, and what its socket also takes.
+
+  The data is the site's `lib/connectorDetails.ts`. Only sure facts are in it; a connector without an entry shows its card's text. `?c=<code>` opens the details at once.
