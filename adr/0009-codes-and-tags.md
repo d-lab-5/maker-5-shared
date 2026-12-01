@@ -45,3 +45,11 @@ was written to it.
 - A label printed today still works when the part moves to another workspace.
 - The hosting needs rewrites for `/t/*` and `/T/*`; without them, the 404 page
   forwards a code to `/t/?c=<code>`.
+
+**Amended (2026-12-01): the cable flag.** A label for a cable, 88 × 15 mm: the
+printed face (a 12 mm QR, the code and the name), 20 mm that wraps the cable,
+and a blank as long as the face. Wrapped round a cable up to 6 mm thick, the
+blank's glue meets the face's and the two stand off as one flag, with the QR
+outside and nothing on the cable itself to wear off. It prints on its own sheet
+or packed in the print queue, and is offered on serial units and on articles in
+cables.
