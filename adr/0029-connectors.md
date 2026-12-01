@@ -67,3 +67,4 @@ A cable lists both ends, and a power strip its six sockets. An admin saves them 
   - what its plug also fits, and what its socket also takes.
 
   The data is the site's `lib/connectorDetails.ts`. Only sure facts are in it; a connector without an entry shows its card's text. `?c=<code>` opens the details at once.
+- **A tenth group, IKEA lighting:** the small two-pole 24 V plug of IKEA's cabinet and furniture lights, which goes into ANSLUTA and TRÅDFRI drivers, and the mains cord into such a driver. A brand's own system earns a group when people sort their things by it. These drawings are approximate, drawn from the plug rather than a published drawing. 115 concepts in all.
