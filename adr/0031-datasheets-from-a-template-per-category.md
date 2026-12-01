@@ -21,7 +21,7 @@ DigitalHome.Cloud describes equipment with REC and Brick. Brick defines some of 
 
 **A template names what a category asks for.** `m5:SheetTemplate` with `m5:forCategory` and `m5:asks`, an ordered list of characteristics.
 - An article's form is every article's template (dimensions, weight, operating temperature), then its top category's, then its subcategory's, each characteristic once.
-- The first templates cover power supplies, converters and batteries, storage, microcontrollers and single-board computers, sensors, motors, servos and relays, lights, displays, passives, cables, filament, and networking (Wi-Fi standard and bands, speed, Ethernet ports, chipset, Linux without an extra driver). The other categories have the general fields, and their top category's where there is one.
+- The first templates cover power supplies, converters and batteries, storage, microcontrollers and single-board computers, sensors, motors, servos and relays, lights, displays, passives, cables, filament, fans (frame size, airflow, noise, IP class after IEC 60529, bearing, PWM), switch actuators and smart plugs (channels, contact rating, maximum load, radio, power metering), and networking (Wi-Fi standard and bands, speed, Ethernet ports, chipset, Linux without an extra driver). The other categories have the general fields, and their top category's where there is one.
 
 **A value names its characteristic.** It stays a `schema:PropertyValue`, and carries `schema:propertyID` with the characteristic's IRI. Its unit is the characteristic's; the server refuses another. Values without one stay as they are: older datasheets, and values no template asks for.
 
