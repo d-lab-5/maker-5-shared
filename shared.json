@@ -18,6 +18,7 @@
     "files": [
       "tbox/maker-5.ttl",
       "tbox/maker-5-concepts.ttl",
+      "tbox/maker-5-datasheets.ttl",
       "shapes/maker-5-shapes.ttl"
     ],
     "source": "../maker-5-cloud/packages/ontology"
