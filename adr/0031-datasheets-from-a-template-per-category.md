@@ -40,3 +40,20 @@ DigitalHome.Cloud describes equipment with REC and Brick. Brick defines some of 
 - Where Brick has a property, a value can be exported to DigitalHome.Cloud's graph as that property.
 - A new characteristic or template is a change to the ontology, in its source, then synced to the docs, the edge and the generated lists. The ontology tests check that every template names real characteristics and categories, that each characteristic is whole, and, given a copy of Brick, that every match is a Brick entity property.
 - A new unit is added to the value shape, the module's labels and the site's list together.
+
+**Amended (2026-12-01): PC peripherals.** A top category, peripherals, holds
+mice, keyboards, pen tablets, webcams, headsets, USB hubs and docks, printers
+and scanners, and game controllers; monitors stay in media/displays. Its
+template asks for the connection (wired, a 2.4 GHz receiver, Bluetooth), the
+interface, the USB id (vendor:product), the batteries it takes and whether
+Linux runs it without an extra driver. Each subcategory adds its own: sensor
+resolution (dpi) and buttons, keyboard layout and keypad, active area and
+pressure levels, frame rate, ports and Power Delivery, print technology.
+
+**The batteries a device takes are its holder, a socket.** Saving
+`battery-holder` sets that cell size on the article as a socket, where a
+cell's size and a bulb's base stay plugs: a mouse that takes AA cells then
+fits the AA cells in the stock.
+
+The generator of `maker-5-datasheets.ttl` is kept beside it, in
+`packages/ontology/scripts/datasheets.py`.

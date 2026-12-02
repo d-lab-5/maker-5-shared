@@ -37,3 +37,11 @@ An agent can often tell from a photo: the rating plate, the markings on a chip, 
 - On a PC the camera opens in the page, at its highest resolution (up to 4K), and can switch between cameras. A browser on a computer ignores the phone's `capture` and would open a file dialog.
 - "What is this?" photos are kept at 2560 px, sharper than the shelf's 1600, because a rating plate is read off them.
 - `look_at_item` sends photos until 4.5 MB of them; it names the rest, to be asked for one at a time.
+
+**Amended (2026-12-01): what is plugged in.** A thing with a USB plug can be
+plugged into the edge's computer. The edge reads it from sysfs: its ids, the
+maker and name it gives, its serial (a network adapter's MAC when it has none)
+and a category guessed from its classes. The Intake tab offers it to fill an
+item, and the edge's chat has `usb_devices()`. Hubs and the computer's own
+devices are left out. A stick gives its size and model only: the edge never
+mounts it or lists its files, which are its owner's.
