@@ -49,9 +49,11 @@ and fr, and a search in any language:
   controls, sockets and outlets, lighting, appliances, metering, earthing.
   These are DigitalHome.Cloud core's 47 symbols, ported by a script, with
   their IEC 60617 numbers and NF C 15-100 clauses.
-- **Scenes**: Christmas, celebration, wellness and massage, cozy, home,
-  workshop, water and sanitary, safety, weather. These are 85 Tabler
-  icons, in favicon style.
+- **Scenes**: Christmas, Easter and spring, Halloween and carnival,
+  celebration, wellness and massage, cozy, home, kitchen and pantry,
+  garden, children and toys, storage and household, workshop, water and
+  sanitary, sport, travel and outdoors, music and media, animals, health,
+  safety, weather. These are 213 Tabler icons, in favicon style.
 
 The safety signs of ISO 7010 are not copied. Only generic shapes are used:
 a warning triangle and a lightning bolt.
