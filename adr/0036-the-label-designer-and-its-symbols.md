@@ -57,9 +57,19 @@ and fr, and a search in any language:
 - **Scenes**: Christmas, Easter and spring, Halloween and carnival,
   celebration, wellness and massage, cozy, home, kitchen and pantry,
   garden, children and toys, storage and household, workshop, water and
-  sanitary, ventilation and air, sport, travel and outdoors, music and
-  media, animals, health, safety, weather. These are 235 Tabler icons, in
-  favicon style.
+  sanitary, ventilation and air, light and lighting scenes, switches and
+  power, household appliances, network and devices, sport, travel and
+  outdoors, music and media, animals, health, safety, weather. These are
+  286 icons in favicon style: Tabler icons, and where Tabler has none (a
+  ventilator, a shower, a soldering iron, an LED strip, fairy lights, a
+  spot, a ceiling lamp, an RJ45 socket, oven, hob, kettle, toaster,
+  dishwasher) our own drawings in its style.
+
+**Lighting scenes** are named by what the light is for: work (bright),
+cozy (dim), reading, movie, dinner, night.
+
+**The editor** duplicates, copies and pastes an element (also onto
+another label), and sends it to the front or the back.
 
 The safety signs of ISO 7010 are not copied. Only generic shapes are used:
 a warning triangle and a lightning bolt.
