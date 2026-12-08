@@ -57,4 +57,4 @@ How it works:
 - A fix to the scanner rules or the store is made once and taken by both products with a new tag.
 - **A product's tests now cover only its own side:** the profile, the handlers, MCP. Maker-5's backend runs 39; the moved ones run in the package.
 - **Changing the store means a release of the package,** then a dependency bump here. A local `npm i ../dlab5-inventory` tries a change first.
-- **The web side** (scanner, camera, flows) is still in this site; it moves into the package as `@dlab5/inventory/react` when DigitalHome.Cloud's scanner is built.
+- **The web side** (scanner, camera, flows) is in the package since v0.6.0, as `@dlab5/inventory/react` (with `labels.css`), built for DigitalHome.Cloud's scanner; this site moves onto it in a later release. v0.6.0 also adds space rights (`seesSpace`, `worksSpace`) and a profile without counted parts (`tracking`), neither of which changes Maker-5.
